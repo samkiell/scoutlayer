@@ -99,7 +99,7 @@ flowchart LR
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 20.19 or newer (Node.js 22 LTS or newer recommended). Next.js 16 requires at least 20.9, and the MongoDB 7 driver raises the minimum to 20.19.
 - MongoDB Atlas cluster (or local MongoDB)
 - API keys for Groq, OpenAI, Tavily, and a GitHub Personal Access Token
 - Google OAuth credentials (for NextAuth)
@@ -108,20 +108,20 @@ flowchart LR
 
 ```bash
 # Clone the repo
-git clone https://github.com/samkielio/scoutlayer.git
+git clone https://github.com/samkiell/scoutlayer.git
 cd scoutlayer
 
 # Install dependencies
-npm install
+npm ci
 
 # Copy env template and fill in your keys
-cp .env.example .env
+cp .env.example .env.local
 
 # Run the dev server
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3000](http://localhost:3000). Keep local credentials in the ignored `.env.local` file; do not commit it.
 
 ### Environment Variables
 
